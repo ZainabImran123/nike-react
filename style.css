@@ -1,18 +1,31 @@
-nav{
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+nav {
     height: 50px;
     width: 100%;
     background-color: white;
-    box-shadow: 5px 5px 9px rgb(199, 190, 190) ;
+    box-shadow: 5px 5px 9px rgb(199, 190, 190);
     box-shadow: 2px solid rgb(107, 105, 105);
     position: fixed;
     background-color: rgb(250, 246, 247);
     margin-top: 0px;
-    
+
 }
 
-.logo{
+.logo {
     display: flex;
-    justify-content:none;
+    justify-content: none;
     margin-top: 10px;
     margin-left: 130px;
     height: 30px;
@@ -20,96 +33,109 @@ nav{
     gap: 5px;
     cursor: pointer;
 }
-.items{
-     display: flex;
-     justify-content: none;
-     flex-wrap: wrap;
-     gap:10px;
-     text-decoration: none;
-}
-.items-one{
+
+.items {
     display: flex;
-    gap:70px;
+    justify-content: none;
+    flex-wrap: wrap;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.items-one {
+    display: flex;
+    gap: 70px;
     color: rgb(51, 50, 50);
     margin-top: -30px;
     margin-left: 900px;
-    text-decoration:none;
+    text-decoration: none;
 }
-a{
+
+a {
     color: rgb(59, 59, 59);
     font-family: sans-serif;
     font-size: 18px;
     text-decoration: none;
 }
-a:hover{
+
+a:hover {
     transition: 2px;
     color: black;
 }
-.one{
+
+.one {
     display: flex;
     justify-content: none;
     flex-wrap: wrap;
     font-family: sans-serif;
-    margin-top:10px;
+    margin-top: 10px;
     color: rgb(61, 58, 58);
     list-style: none;
 }
-.span1{
+
+.span1 {
     margin-top: 4px;
     font-weight: bold;
     color: rgb(250, 80, 18);
     font-family: sans-serif;
 }
-.span2{
+
+.span2 {
     font-weight: bold;
     margin-top: 4px;
     color: black;
     font-family: sans-serif;
     gap: 5px;
 }
-.shoes{
+
+.shoes {
     height: 560px;
     width: 620px;
     margin-top: 70px;
     margin-left: 155px;
 }
-.banner{
+
+.banner {
     height: 700px;
     width: 100%;
     background-color: rgb(248, 226, 231);
 
 }
-.span3{
-    letter-spacing:0px;
-    font-size:45px;
+
+.span3 {
+    letter-spacing: 0px;
+    font-size: 45px;
     margin: 0 auto;
     margin-top: -430px;
-    margin-left:970px;
+    margin-left: 970px;
     font-weight: bold;
     color: rgb(250, 80, 18);
     font-family: sans-serif;
 }
-.span4{
-    letter-spacing:0px;
-    font-size:45px;
+
+.span4 {
+    letter-spacing: 0px;
+    font-size: 45px;
     margin: 0 auto;
-    margin-top:-139px;
-    margin-left:970px;
+    margin-top: -139px;
+    margin-left: 970px;
     font-weight: bold;
-    color:rgb(19, 4, 48);
+    color: rgb(19, 4, 48);
     font-family: sans-serif;
 }
-.span5{
-    height:50px;
+
+.span5 {
+    height: 50px;
     width: 340px;
     display: flex;
     justify-content: none;
     flex-wrap: wrap;
     font-size: 20px;
-    margin-top:30px;
-    margin-left:973px;
+    margin-top: 30px;
+    margin-left: 973px;
 }
-.button{
+
+.button {
     display: flex;
     padding-left: 22px;
     justify-content: none;
@@ -121,19 +147,23 @@ a:hover{
     margin-top: 40px;
     margin-left: 970px;
 }
-.trolly{
+
+.trolly {
     height: 20px;
     width: 20px;
 }
-.box1{
+
+.box1 {
     display: flex;
     justify-content: none;
     flex-wrap: wrap;
 }
-p{
+
+p {
     color: white;
 }
-.main{
+
+.main {
     display: flex;
     justify-content: none;
     flex-wrap: wrap;
@@ -142,7 +172,8 @@ p{
     background-color: rgb(224, 224, 250);
     justify-content: space-evenly;
 }
-.mainer{
+
+.mainer {
     display: flex;
     justify-content: none;
     flex-wrap: wrap;
@@ -152,7 +183,7 @@ p{
     justify-content: space-evenly;
 }
 
-h1{
+h1 {
     margin-top: -50px;
     padding-left: 22px;
     font-size: 24px;
@@ -160,22 +191,25 @@ h1{
     font-style: normal;
     color: rgb(5, 5, 146);
 }
-.para{
+
+.para {
     font-size: 15px;
     font-family: sans-serif;
     color: rgb(32, 32, 32);
     padding-left: 22px;
     margin-top: -18px;
 }
-.price{
+
+.price {
     font-size: 16px;
     font-family: sans-serif;
     color: rgb(209, 40, 40);
     margin-top: -2px;
     margin-left: 22px;
 }
-.img{
-    height:408px;
+
+.img {
+    height: 408px;
     width: 408px;
     background-color: rgb(224, 224, 250);
     border-radius: 22px;
@@ -184,9 +218,10 @@ h1{
     margin-top: 5px;
     margin-bottom: 50px;
 }
-.imgg{
-    
-    height:390px;
+
+.imgg {
+
+    height: 390px;
     width: 390px;
     background-color: rgb(224, 224, 250);
     border-radius: 22px;
@@ -195,11 +230,13 @@ h1{
     margin-top: 5px;
     margin-bottom: 50px;
 }
-.image{
+
+.image {
     width: 400px;
     height: 416px;
 }
-.btn1{
+
+.btn1 {
     margin-left: 260px;
     padding-left: 19px;
     margin-top: -20px;
@@ -210,7 +247,8 @@ h1{
     background-color: rgb(17, 17, 161);
 
 }
-.btn2{
+
+.btn2 {
     margin-left: 260px;
     padding-left: 19px;
     margin-top: -20px;
@@ -221,7 +259,8 @@ h1{
     background-color: rgb(17, 17, 161);
 
 }
-.btn3{
+
+.btn3 {
     margin-left: 260px;
     padding-left: 19px;
     margin-top: -20px;
@@ -232,7 +271,8 @@ h1{
     background-color: rgb(17, 17, 161);
 
 }
-.btn4{
+
+.btn4 {
     margin-left: 260px;
     padding-left: 19px;
     margin-top: -20px;
@@ -243,7 +283,8 @@ h1{
     background-color: rgb(17, 17, 161);
 
 }
-.btn5{
+
+.btn5 {
     margin-left: 260px;
     padding-left: 19px;
     margin-top: -20px;
@@ -254,7 +295,8 @@ h1{
     background-color: rgb(17, 17, 161);
 
 }
-.btn6{
+
+.btn6 {
     margin-left: 260px;
     padding-left: 19px;
     margin-top: -20px;
@@ -265,12 +307,14 @@ h1{
     background-color: rgb(17, 17, 161);
 
 }
-.boss{
+
+.boss {
 
     width: 100%;
-     background-color: rgb(224, 224, 250);
+    background-color: rgb(224, 224, 250);
 }
-.heading{
+
+.heading {
     padding-top: 80px;
     padding-left: 100px;
     height: 50px;
@@ -282,7 +326,8 @@ h1{
     color: rgb(11, 11, 24);
     margin-top: 30px;
 }
-.box2{
+
+.box2 {
     width: 440px;
     height: 570px;
     display: block;
@@ -292,7 +337,8 @@ h1{
     margin-top: 100px;
     margin-left: 30px;
 }
-.box3{
+
+.box3 {
     width: 440px;
     height: 570px;
     display: block;
@@ -302,7 +348,8 @@ h1{
     margin-top: 100px;
     margin-left: 30px;
 }
-.box4{
+
+.box4 {
     width: 440px;
     height: 570px;
     display: block;
@@ -312,7 +359,8 @@ h1{
     margin-top: 100px;
     margin-left: 30px;
 }
-.box5{
+
+.box5 {
     width: 440px;
     height: 570px;
     display: block;
@@ -322,7 +370,8 @@ h1{
     margin-top: 100px;
     margin-left: 30px;
 }
-.box6{
+
+.box6 {
     width: 440px;
     height: 570px;
     display: block;
@@ -332,7 +381,8 @@ h1{
     margin-top: 100px;
     margin-left: 30px;
 }
-.box7{
+
+.box7 {
     width: 440px;
     height: 570px;
     display: block;
@@ -342,12 +392,14 @@ h1{
     margin-top: 100px;
     margin-left: 30px;
 }
-.big{
+
+.big {
     height: 299px;
     width: 494px;
     margin-left: 850px;
 }
-.box8{
+
+.box8 {
     width: 500px;
     height: 140px;
     display: block;
@@ -357,7 +409,8 @@ h1{
     margin-top: 10px;
     margin-left: 30px;
 }
-.box9{
+
+.box9 {
     width: 500px;
     height: 140px;
     display: block;
@@ -368,7 +421,8 @@ h1{
     margin-left: 30px;
     margin-bottom: 0;
 }
-.box10{
+
+.box10 {
     width: 500px;
     height: 140px;
     display: block;
@@ -379,56 +433,75 @@ h1{
     margin-left: 30px;
     margin-bottom: 0;
 }
-.mainbox{
+
+.mainbox {
     height: 450px;
-    margin-top:-400px;
+    margin-top: -400px;
     margin-left: 100px;
     gap: 10px;
 }
-h3{
+
+h3 {
     font-size: 17px;
     font-family: sans-serif;
     color: rgb(20, 20, 78);
     padding-left: 180px;
     margin-top: -80px;
 }
-h5{
+
+h5 {
     font-size: 14px;
     font-family: sans-serif;
     color: rgb(20, 20, 78);
-     padding-left: 180px;
-     margin-top: -7px;
+    padding-left: 180px;
+    margin-top: -7px;
 
 }
-.pic{
+
+.pic {
     height: 86px;
     width: 80px;
     padding-top: 40px;
     padding-left: 50px;
 }
-.footer{
-    height: 220px;
+
+.footer {
+    height: auto;
     width: 100%;
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     flex-wrap: wrap;
     background-color: white;
     margin-top: 50px;
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding: 40px 20px;
+    gap: 20px;
 }
-h6{
-    font-size: 17px;
+
+.footer ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+h6 {
+    font-size: 16px;
     font-family: sans-serif;
     color: rgb(17, 17, 54);
     font-weight: bold;
-    list-style: none;
-    list-style: none;
-    list-style-type: none;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
 }
-li{
+
+li {
     list-style: none;
-    font-size: 17px;
+    font-size: 14px;
     font-family: sans-serif;
-    color: rgb(14, 14, 29);
+    color: rgb(80, 80, 95);
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+li:hover {
+    color: rgb(250, 80, 18);
 }

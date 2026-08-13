@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nike React</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
 </head>
 
 <body>
@@ -33,14 +34,16 @@
                     src="https://raw.githubusercontent.com/mustaquenadim/responsive-landing-page/main/Photos/Group%2033092.png"
                     alt="Nike React Banner Shoe">
             </div>
-            <div class="span3"><span>NIKE REACT</span></div>
-            <div><span class="span4">INFINITY RUN 2</span></div>
-            <div class="span5"><span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore omnis ipsa
-                    inventore</span></div>
-            <div class="box1">
-                <button class="button">
-                    <p>BUY NOW</p>
-                </button>
+            <div class="banner-details">
+                <div class="span3"><span>NIKE REACT</span></div>
+                <div><span class="span4">INFINITY RUN 2</span></div>
+                <div class="span5"><span>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tempore omnis ipsa
+                        inventore</span></div>
+                <div class="box1">
+                    <button class="button">
+                        <p>BUY NOW</p>
+                    </button>
+                </div>
             </div>
         </div>
     </header>
@@ -147,22 +150,28 @@
                 <img class="pic"
                     src="https://raw.githubusercontent.com/mustaquenadim/responsive-landing-page/main/Logo,%20Icon/image%2012.png"
                     alt="Find the Perfect Fit Icon">
-                <h3>Find the Perfect Fit</h3>
-                <h5>Everybody is different, which is why we offer styles for everybody.</h5>
+                <div class="service-text">
+                    <h3>Find the Perfect Fit</h3>
+                    <h5>Everybody is different, which is why we offer styles for everybody.</h5>
+                </div>
             </div>
             <div class="box9">
                 <img class="pic"
                     src="https://raw.githubusercontent.com/mustaquenadim/responsive-landing-page/main/Logo,%20Icon/image%2013.png"
                     alt="Free Exchanges Icon">
-                <h3>Free Exchanges</h3>
-                <h5>One of the many reasons you can shop with peace of mind.</h5>
+                <div class="service-text">
+                    <h3>Free Exchanges</h3>
+                    <h5>One of the many reasons you can shop with peace of mind.</h5>
+                </div>
             </div>
             <div class="box10">
                 <img class="pic"
                     src="https://raw.githubusercontent.com/mustaquenadim/responsive-landing-page/main/Logo,%20Icon/image%2014.png"
                     alt="Contact Our Seller Icon">
-                <h3>Contact Our Seller</h3>
-                <h5>They are here to help you. That's quite literally what we pay for them.</h5>
+                <div class="service-text">
+                    <h3>Contact Our Seller</h3>
+                    <h5>They are here to help you. That's quite literally what we pay for them.</h5>
+                </div>
             </div>
         </div>
 
@@ -197,9 +206,12 @@
             </ul>
         </div>
     </div>
+
+    <!-- External Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
 </body>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="script.js"></script>
 
 </html>

@@ -1,5 +1,7 @@
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 html,
@@ -9,496 +11,325 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+    font-family: sans-serif;
+    background-color: rgb(224, 224, 250);
 }
 
+/* 
+  FIX: 
+  z-index: 9999 ensures navbar ALWAYS stays above all scrolling images and cards.
+  position: fixed keeps it attached to top of screen.
+*/
 nav {
-    height: 50px;
+    height: 60px;
     width: 100%;
-    background-color: white;
-    box-shadow: 5px 5px 9px rgb(199, 190, 190);
-    box-shadow: 2px solid rgb(107, 105, 105);
-    position: fixed;
     background-color: rgb(250, 246, 247);
-    margin-top: 0px;
-
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+    /* Highest priority layer */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
 }
 
 .logo {
     display: flex;
-    justify-content: none;
-    margin-top: 10px;
-    margin-left: 130px;
-    height: 30px;
-    width: 80px;
-    gap: 5px;
+    align-items: center;
+    gap: 8px;
     cursor: pointer;
 }
 
-.items {
-    display: flex;
-    justify-content: none;
-    flex-wrap: wrap;
-    gap: 10px;
-    text-decoration: none;
-}
-
-.items-one {
-    display: flex;
-    gap: 70px;
-    color: rgb(51, 50, 50);
-    margin-top: -30px;
-    margin-left: 900px;
-    text-decoration: none;
-}
-
-a {
-    color: rgb(59, 59, 59);
-    font-family: sans-serif;
-    font-size: 18px;
-    text-decoration: none;
-}
-
-a:hover {
-    transition: 2px;
-    color: black;
-}
-
-.one {
-    display: flex;
-    justify-content: none;
-    flex-wrap: wrap;
-    font-family: sans-serif;
-    margin-top: 10px;
-    color: rgb(61, 58, 58);
-    list-style: none;
+.logo img {
+    height: 30px;
+    width: auto;
 }
 
 .span1 {
-    margin-top: 4px;
     font-weight: bold;
     color: rgb(250, 80, 18);
-    font-family: sans-serif;
+    font-size: 18px;
 }
 
 .span2 {
     font-weight: bold;
-    margin-top: 4px;
     color: black;
-    font-family: sans-serif;
-    gap: 5px;
+    font-size: 18px;
+}
+
+.items-one {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+a {
+    color: rgb(59, 59, 59);
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: rgb(250, 80, 18);
+}
+
+/* Banner / Hero Section */
+.banner {
+    min-height: 700px;
+    width: 100%;
+    background-color: rgb(248, 226, 231);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 8% 40px;
+    position: relative;
+    z-index: 1;
+    /* Lower than nav */
+}
+
+.poster {
+    position: relative;
+    z-index: 2;
+    /* Lower than nav */
 }
 
 .shoes {
-    height: 560px;
-    width: 620px;
-    margin-top: 70px;
-    margin-left: 155px;
+    height: auto;
+    max-width: 580px;
+    width: 100%;
+    filter: drop-shadow(0px 15px 20px rgba(0, 0, 0, 0.15));
 }
 
-.banner {
-    height: 700px;
-    width: 100%;
-    background-color: rgb(248, 226, 231);
-
+.banner-details {
+    max-width: 450px;
 }
 
 .span3 {
-    letter-spacing: 0px;
     font-size: 45px;
-    margin: 0 auto;
-    margin-top: -430px;
-    margin-left: 970px;
     font-weight: bold;
     color: rgb(250, 80, 18);
-    font-family: sans-serif;
 }
 
 .span4 {
-    letter-spacing: 0px;
     font-size: 45px;
-    margin: 0 auto;
-    margin-top: -139px;
-    margin-left: 970px;
     font-weight: bold;
     color: rgb(19, 4, 48);
-    font-family: sans-serif;
 }
 
 .span5 {
-    height: 50px;
-    width: 340px;
-    display: flex;
-    justify-content: none;
-    flex-wrap: wrap;
-    font-size: 20px;
-    margin-top: 30px;
-    margin-left: 973px;
+    font-size: 16px;
+    color: rgb(60, 60, 60);
+    margin: 20px 0;
+    line-height: 1.5;
 }
 
 .button {
     display: flex;
-    padding-left: 22px;
-    justify-content: none;
-    flex-wrap: wrap;
-    height: 50px;
-    width: 120px;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    width: 130px;
     border-radius: 7px;
     background-color: rgb(17, 17, 161);
-    margin-top: 40px;
-    margin-left: 970px;
+    border: none;
+    cursor: pointer;
 }
 
-.trolly {
-    height: 20px;
-    width: 20px;
-}
-
-.box1 {
-    display: flex;
-    justify-content: none;
-    flex-wrap: wrap;
-}
-
-p {
+.button p {
     color: white;
+    font-weight: bold;
 }
 
-.main {
-    display: flex;
-    justify-content: none;
-    flex-wrap: wrap;
-    height: 599px;
-    width: 100%;
-    background-color: rgb(224, 224, 250);
-    justify-content: space-evenly;
-}
-
-.mainer {
-    display: flex;
-    justify-content: none;
-    flex-wrap: wrap;
-    height: 800px;
-    width: 100%;
-    background-color: rgb(224, 224, 250);
-    justify-content: space-evenly;
-}
-
-h1 {
-    margin-top: -50px;
-    padding-left: 22px;
-    font-size: 24px;
-    font-family: sans-serif;
-    font-style: normal;
-    color: rgb(5, 5, 146);
-}
-
-.para {
-    font-size: 15px;
-    font-family: sans-serif;
-    color: rgb(32, 32, 32);
-    padding-left: 22px;
-    margin-top: -18px;
-}
-
-.price {
-    font-size: 16px;
-    font-family: sans-serif;
-    color: rgb(209, 40, 40);
-    margin-top: -2px;
-    margin-left: 22px;
-}
-
-.img {
-    height: 408px;
-    width: 408px;
-    background-color: rgb(224, 224, 250);
-    border-radius: 22px;
-    margin-left: 13px;
-    margin-right: 13px;
-    margin-top: 5px;
-    margin-bottom: 50px;
-}
-
-.imgg {
-
-    height: 390px;
-    width: 390px;
-    background-color: rgb(224, 224, 250);
-    border-radius: 22px;
-    margin-left: 13px;
-    margin-right: 13px;
-    margin-top: 5px;
-    margin-bottom: 50px;
-}
-
-.image {
-    width: 400px;
-    height: 416px;
-}
-
-.btn1 {
-    margin-left: 260px;
-    padding-left: 19px;
-    margin-top: -20px;
-    display: flex;
-    height: 50px;
-    width: 120px;
-    border-radius: 7px;
-    background-color: rgb(17, 17, 161);
-
-}
-
-.btn2 {
-    margin-left: 260px;
-    padding-left: 19px;
-    margin-top: -20px;
-    display: flex;
-    height: 50px;
-    width: 120px;
-    border-radius: 7px;
-    background-color: rgb(17, 17, 161);
-
-}
-
-.btn3 {
-    margin-left: 260px;
-    padding-left: 19px;
-    margin-top: -20px;
-    display: flex;
-    height: 50px;
-    width: 120px;
-    border-radius: 7px;
-    background-color: rgb(17, 17, 161);
-
-}
-
-.btn4 {
-    margin-left: 260px;
-    padding-left: 19px;
-    margin-top: -20px;
-    display: flex;
-    height: 50px;
-    width: 120px;
-    border-radius: 7px;
-    background-color: rgb(17, 17, 161);
-
-}
-
-.btn5 {
-    margin-left: 260px;
-    padding-left: 19px;
-    margin-top: -20px;
-    display: flex;
-    height: 50px;
-    width: 120px;
-    border-radius: 7px;
-    background-color: rgb(17, 17, 161);
-
-}
-
-.btn6 {
-    margin-left: 260px;
-    padding-left: 19px;
-    margin-top: -20px;
-    display: flex;
-    height: 50px;
-    width: 120px;
-    border-radius: 7px;
-    background-color: rgb(17, 17, 161);
-
-}
-
+/* Content & Products Grid */
 .boss {
-
     width: 100%;
     background-color: rgb(224, 224, 250);
+    padding-bottom: 50px;
+    position: relative;
+    z-index: 1;
+    /* Lower than nav so items pass UNDER navbar */
 }
 
 .heading {
-    padding-top: 80px;
-    padding-left: 100px;
-    height: 50px;
-    width: 100%;
-    background-color: rgb(224, 224, 250);
-    font-family: sans-serif;
-    font-size: 29px;
+    padding-top: 60px;
+    padding-left: 8%;
+    font-size: 28px;
     font-weight: bold;
     color: rgb(11, 11, 24);
-    margin-top: 30px;
+    margin-bottom: 20px;
 }
 
-.box2 {
-    width: 440px;
-    height: 570px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 26px;
-    background-color: white;
-    margin-top: 100px;
-    margin-left: 30px;
+.main,
+.mainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    padding: 0 5%;
 }
 
-.box3 {
-    width: 440px;
-    height: 570px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 26px;
-    background-color: white;
-    margin-top: 100px;
-    margin-left: 30px;
-}
-
-.box4 {
-    width: 440px;
-    height: 570px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 26px;
-    background-color: white;
-    margin-top: 100px;
-    margin-left: 30px;
-}
-
-.box5 {
-    width: 440px;
-    height: 570px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 26px;
-    background-color: white;
-    margin-top: 100px;
-    margin-left: 30px;
-}
-
-.box6 {
-    width: 440px;
-    height: 570px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 26px;
-    background-color: white;
-    margin-top: 100px;
-    margin-left: 30px;
-}
-
+.box2,
+.box3,
+.box4,
+.box5,
+.box6,
 .box7 {
-    width: 440px;
-    height: 570px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 26px;
+    width: 380px;
     background-color: white;
-    margin-top: 100px;
-    margin-left: 30px;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 1;
+    /* Lower than navbar */
 }
 
+.img,
+.imgg {
+    height: 280px;
+    width: 100%;
+    background-color: rgb(240, 240, 255);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.image {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+}
+
+h1 {
+    font-size: 20px;
+    color: rgb(5, 5, 146);
+    margin-bottom: 8px;
+}
+
+.para {
+    font-size: 14px;
+    color: rgb(80, 80, 80);
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(209, 40, 40);
+    margin-bottom: 15px;
+}
+
+.btn1,
+.btn2,
+.btn3,
+.btn4,
+.btn5,
+.btn6 {
+    align-self: flex-end;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    width: 120px;
+    border-radius: 7px;
+    background-color: rgb(17, 17, 161);
+    border: none;
+    cursor: pointer;
+}
+
+.btn1 p,
+.btn2 p,
+.btn3 p,
+.btn4 p,
+.btn5 p,
+.btn6 p {
+    color: white;
+    font-weight: bold;
+}
+
+/* Feature & Service Section */
 .big {
-    height: 299px;
-    width: 494px;
-    margin-left: 850px;
-}
-
-.box8 {
-    width: 500px;
-    height: 140px;
+    height: auto;
+    max-width: 450px;
+    width: 100%;
     display: block;
-    border: 1px solid white;
-    border-radius: 17px;
-    background-color: white;
-    margin-top: 10px;
-    margin-left: 30px;
-}
-
-.box9 {
-    width: 500px;
-    height: 140px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 17px;
-    background-color: white;
-    margin-top: 20px;
-    margin-left: 30px;
-    margin-bottom: 0;
-}
-
-.box10 {
-    width: 500px;
-    height: 140px;
-    display: block;
-    border: 1px solid white;
-    border-radius: 17px;
-    background-color: white;
-    margin-top: 20px;
-    margin-left: 30px;
-    margin-bottom: 0;
+    margin: 40px auto;
 }
 
 .mainbox {
-    height: 450px;
-    margin-top: -400px;
-    margin-left: 100px;
-    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin: 40px auto;
+}
+
+.box8,
+.box9,
+.box10 {
+    width: 90%;
+    max-width: 550px;
+    min-height: 120px;
+    background-color: white;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.pic {
+    height: 60px;
+    width: 60px;
+    margin-right: 20px;
 }
 
 h3 {
-    font-size: 17px;
-    font-family: sans-serif;
+    font-size: 18px;
     color: rgb(20, 20, 78);
-    padding-left: 180px;
-    margin-top: -80px;
+    margin-bottom: 5px;
 }
 
 h5 {
     font-size: 14px;
-    font-family: sans-serif;
-    color: rgb(20, 20, 78);
-    padding-left: 180px;
-    margin-top: -7px;
-
+    color: rgb(80, 80, 110);
+    font-weight: normal;
 }
 
-.pic {
-    height: 86px;
-    width: 80px;
-    padding-top: 40px;
-    padding-left: 50px;
-}
-
+/* Footer Section */
 .footer {
-    height: auto;
     width: 100%;
     display: flex;
     justify-content: space-around;
     flex-wrap: wrap;
     background-color: white;
-    margin-top: 50px;
-    padding: 40px 20px;
-    gap: 20px;
+    padding: 50px 8%;
+    gap: 30px;
 }
 
 .footer ul {
-    margin: 0;
-    padding: 0;
     list-style: none;
 }
 
 h6 {
-    font-size: 16px;
-    font-family: sans-serif;
+    font-size: 15px;
     color: rgb(17, 17, 54);
     font-weight: bold;
     margin-bottom: 15px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
 }
 
 li {
-    list-style: none;
     font-size: 14px;
-    font-family: sans-serif;
     color: rgb(80, 80, 95);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
     cursor: pointer;
 }
 
